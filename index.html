@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Olivespire — Los Angeles Designer Furniture & Objects</title>
+  <meta name="description" content="Spaces that breathe. Objects that endure. Olivespire crafts premium designer furniture and objects in Los Angeles — warm, tactile, and rooted in California light." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Inter:wght@300;400&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            alabaster: '#F9F6F0',
+            terracotta: '#1C1A17',
+            travertine: '#E3DEC3',
+            charcoal: '#3D3935',
+            'warm-charcoal': '#2A2724',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+          letterSpacing: {
+            widest: '0.35em',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    html {
+      background-color: #F9F6F0;
+      color: #1C1A17;
+    }
+
+    body {
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      font-feature-settings: "liga" 1, "kern" 1;
+    }
+
+    ::selection {
+      background-color: #E3DEC3;
+      color: #1C1A17;
+    }
+
+    .hero-image {
+      animation: slowReveal 2.4s ease-out forwards;
+    }
+
+    @keyframes slowReveal {
+      from { opacity: 0; transform: scale(1.04); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    .fade-up {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 1.2s ease, transform 1.2s ease;
+    }
+
+    .fade-up.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .grid-piece img {
+      transition: transform 1.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    }
+
+    .grid-piece:hover img {
+      transform: scale(1.03);
+    }
+
+    .manifesto-text {
+      font-size: clamp(3.5rem, 10vw, 9rem);
+      line-height: 0.95;
+      letter-spacing: -0.02em;
+    }
+  </style>
+</head>
+<body class="bg-alabaster text-terracotta font-sans font-light overflow-x-hidden">
+
+  <!-- Header -->
+  <header id="site-header" class="fixed top-0 left-0 right-0 z-50 mix-blend-difference transition-all duration-700">
+    <nav class="flex items-center justify-between px-8 md:px-16 lg:px-24 py-8 md:py-10">
+      <a href="#" id="logo-link" class="font-serif text-sm md:text-base tracking-widest text-white uppercase">Olivespire</a>
+      <ul class="flex items-center gap-8 md:gap-14 text-[11px] md:text-xs tracking-[0.25em] uppercase">
+        <li><a href="#spaces" class="nav-link text-white/90 hover:text-white transition-colors duration-500">Spaces</a></li>
+        <li><a href="#materiality" class="nav-link text-white/90 hover:text-white transition-colors duration-500">Materiality</a></li>
+        <li><a href="#dialogue" class="nav-link text-white/90 hover:text-white transition-colors duration-500">Dialogue</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section id="hero" class="relative h-screen min-h-[700px] flex items-end">
+    <div class="absolute inset-0">
+      <img
+        src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=80"
+        alt="Sun-drenched architectural interior with warm natural light"
+        class="hero-image w-full h-full object-cover"
+      />
+    </div>
+    <div class="absolute inset-0 bg-gradient-to-t from-terracotta/50 via-terracotta/10 to-transparent"></div>
+    <div class="relative z-10 w-full px-8 md:px-16 lg:px-24 pb-20 md:pb-28 lg:pb-36">
+      <p class="text-white/70 text-[10px] md:text-xs tracking-[0.4em] uppercase mb-6 md:mb-8">Los Angeles · Premium Designer Furniture & Objects</p>
+      <h1 class="font-serif text-white text-4xl md:text-6xl lg:text-7xl xl:text-8xl font-light leading-[1.05] max-w-5xl">
+        Spaces that Breathe.<br />
+        <span class="italic font-light">Objects that Endure.</span>
+      </h1>
+    </div>
+  </section>
+
+  <!-- Intro Editorial -->
+  <section class="px-8 md:px-16 lg:px-24 py-32 md:py-44 lg:py-56 max-w-6xl mx-auto">
+    <div class="fade-up">
+      <p class="text-xs tracking-[0.35em] uppercase text-charcoal/60 mb-10">An Introduction</p>
+      <p class="font-serif text-2xl md:text-3xl lg:text-4xl leading-relaxed font-light text-terracotta/90">
+        Olivespire is a Los Angeles atelier — a quiet study in permanence, shaped by the city's golden light, its coastal restraint, and the slow patience of natural materials. We believe the home is not a stage, but a sanctuary. Every piece we create is an invitation to dwell, to touch, to remain.
+      </p>
+    </div>
+  </section>
+
+  <!-- Manifesto -->
+  <section class="px-8 md:px-16 lg:px-24 py-32 md:py-48 lg:py-64 bg-travertine/30">
+    <div class="fade-up max-w-[100vw] overflow-hidden">
+      <blockquote class="manifesto-text font-serif font-light text-terracotta text-center">
+        <span class="block italic">Form follows</span>
+        <span class="block font-normal not-italic mt-2 md:mt-4">feeling.</span>
+      </blockquote>
+      <p class="text-center mt-16 md:mt-24 max-w-xl mx-auto text-sm md:text-base leading-loose text-charcoal/80 font-light">
+        We do not design for trends. We design for the weight of a hand on walnut grain, for the way morning light falls across unglazed clay in a Silver Lake bungalow, for the silence between objects in a well-considered room.
+      </p>
+    </div>
+  </section>
+
+  <!-- Philosophy Interlude -->
+  <section class="px-8 md:px-16 lg:px-24 py-32 md:py-44">
+    <div class="grid md:grid-cols-12 gap-12 md:gap-8 items-start max-w-7xl mx-auto fade-up">
+      <div class="md:col-span-4">
+        <p class="text-xs tracking-[0.35em] uppercase text-charcoal/60 mb-6">Our Philosophy</p>
+        <h2 class="font-serif text-3xl md:text-4xl font-light leading-snug">The art of<br />intentional living</h2>
+      </div>
+      <div class="md:col-span-8 md:pl-12 lg:pl-24 space-y-8">
+        <p class="text-base md:text-lg leading-loose text-charcoal/85 font-light">
+          In an age of excess, Olivespire chooses restraint. From our Los Angeles workshop, work emerges through a dialogue between architect and artisan — between the geometry of space and the irregularity of the human hand. We source materials that age with grace under California light — raw oak that deepens in tone, travertine that records the passage of seasons, linen that softens with use.
+        </p>
+        <p class="text-base md:text-lg leading-loose text-charcoal/85 font-light">
+          Each object is conceived as part of a larger composition: not a product to be displayed, but a presence to be lived with. We reject the disposable. We embrace the imperfect, the tactile, the enduring.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Curated Spaces -->
+  <section id="spaces" class="px-8 md:px-16 lg:px-24 py-24 md:py-36 lg:py-48">
+    <div class="max-w-7xl mx-auto mb-20 md:mb-32 fade-up">
+      <p class="text-xs tracking-[0.35em] uppercase text-charcoal/60 mb-6">Curated Spaces</p>
+      <h2 class="font-serif text-4xl md:text-5xl lg:text-6xl font-light">Rooms imagined<br /><span class="italic">as compositions</span></h2>
+    </div>
+
+    <div class="max-w-[1400px] mx-auto grid grid-cols-12 gap-6 md:gap-8 lg:gap-10">
+
+      <article class="grid-piece col-span-12 md:col-span-7 fade-up">
+        <div class="overflow-hidden mb-6 md:mb-8">
+          <img
+            src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1000&q=80"
+            alt="The Curved Lounge — a sculptural seating arrangement in warm neutral tones"
+            class="w-full aspect-[4/3] md:aspect-[16/11] object-cover"
+          />
+        </div>
+        <div class="md:pl-4">
+          <h3 class="font-serif text-2xl md:text-3xl font-light mb-4">The Curved Lounge</h3>
+          <p class="text-sm md:text-base leading-loose text-charcoal/80 max-w-md font-light">
+            A generous arc of upholstered form, wrapped in undyed Belgian linen. The silhouette invites conversation and repose — soft geometry for rooms that ask nothing and offer everything.
+          </p>
+        </div>
+      </article>
+
+      <article class="grid-piece col-span-12 md:col-span-5 md:mt-24 lg:mt-32 fade-up">
+        <div class="overflow-hidden mb-6 md:mb-8">
+          <img
+            src="https://images.unsplash.com/photo-1538688525198-9b88f6f53126?auto=format&fit=crop&w=1000&q=80"
+            alt="The Raw Oak Dining — sun-drenched warm minimalist room with wooden design objects"
+            class="w-full aspect-[3/4] md:aspect-[4/5] object-cover"
+          />
+        </div>
+        <div>
+          <h3 class="font-serif text-2xl md:text-3xl font-light mb-4">The Raw Oak Dining</h3>
+          <p class="text-sm md:text-base leading-loose text-charcoal/80 max-w-sm font-light">
+            Solid California oak, left raw and honest. The grain tells its own story — knots, whorls, and the quiet strength of a tree that stood for centuries before becoming the heart of an LA home.
+          </p>
+        </div>
+      </article>
+
+      <article class="grid-piece col-span-12 md:col-span-5 md:-mt-8 lg:-mt-16 fade-up">
+        <div class="overflow-hidden mb-6 md:mb-8">
+          <img
+            src="https://images.unsplash.com/photo-1618220179428-22790b461013?auto=format&fit=crop&w=1000&q=80"
+            alt="The Travertine Vessel — sculptural stone object on a minimal surface"
+            class="w-full aspect-[4/5] object-cover"
+          />
+        </div>
+        <div class="md:pr-8">
+          <h3 class="font-serif text-2xl md:text-3xl font-light mb-4">The Travertine Vessel</h3>
+          <p class="text-sm md:text-base leading-loose text-charcoal/80 max-w-sm font-light">
+            Hand-carved from Roman travertine, each vessel bears the fossilized memory of ancient seabeds. Cool to the touch, warm to the eye — a still point in any room.
+          </p>
+        </div>
+      </article>
+
+      <article class="grid-piece col-span-12 md:col-span-7 md:mt-16 lg:mt-24 fade-up">
+        <div class="overflow-hidden mb-6 md:mb-8">
+          <img
+            src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1000&q=80"
+            alt="The Wabi Sabi Corner — an imperfect, beautifully aged interior vignette"
+            class="w-full aspect-[16/10] object-cover"
+          />
+        </div>
+        <div class="md:pl-8">
+          <h3 class="font-serif text-2xl md:text-3xl font-light mb-4">The Wabi Sabi Corner</h3>
+          <p class="text-sm md:text-base leading-loose text-charcoal/80 max-w-lg font-light">
+            An arrangement that celebrates imperfection — cracked plaster, weathered wood, a single ceramic form. Beauty found not in perfection, but in the honest record of time and use.
+          </p>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- LA Placements -->
+  <section id="placements" class="px-8 md:px-16 lg:px-24 py-32 md:py-44 lg:py-56 bg-travertine/20">
+    <div class="max-w-7xl mx-auto fade-up">
+      <p class="text-xs tracking-[0.35em] uppercase text-charcoal/60 mb-6">Where We Dwell</p>
+      <h2 class="font-serif text-4xl md:text-5xl lg:text-6xl font-light mb-16 md:mb-24 max-w-3xl">
+        Placed across<br /><span class="italic">Los Angeles</span>
+      </h2>
+      <div class="grid md:grid-cols-3 gap-16 md:gap-12 lg:gap-20">
+        <div>
+          <h3 class="font-serif text-2xl md:text-3xl font-light mb-5">Private Residences in Malibu</h3>
+          <p class="text-sm md:text-base leading-loose text-charcoal/80 font-light">
+            Coastal homes where Pacific light meets raw oak dining tables and travertine vessels — objects chosen to weather salt air and slow afternoons with equal grace.
+          </p>
+        </div>
+        <div class="md:mt-12">
+          <h3 class="font-serif text-2xl md:text-3xl font-light mb-5">Modernist Bungalows in Silver Lake</h3>
+          <p class="text-sm md:text-base leading-loose text-charcoal/80 font-light">
+            Hillside bungalows with curved lounges and wabi-sabi corners — compositions that honor LA's mid-century bones while embracing organic, hand-formed materiality.
+          </p>
+        </div>
+        <div class="md:mt-24">
+          <h3 class="font-serif text-2xl md:text-3xl font-light mb-5">Boutique Art Galleries in Downtown LA</h3>
+          <p class="text-sm md:text-base leading-loose text-charcoal/80 font-light">
+            Intimate gallery spaces where furniture becomes sculpture — ceramic forms and sculptural seating arranged as quiet dialogues between art, architecture, and the city below.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Spacer Editorial -->
+  <section class="px-8 md:px-16 lg:px-24 py-32 md:py-44 max-w-4xl mx-auto text-center fade-up">
+    <p class="font-serif text-xl md:text-2xl lg:text-3xl italic font-light leading-relaxed text-charcoal/70">
+      "We make objects for people who understand that the most luxurious thing in a room is empty space — and the courage to leave it that way."
+    </p>
+  </section>
+
+  <!-- Materiality Spotlight -->
+  <section id="materiality" class="py-24 md:py-36 lg:py-48">
+    <div class="grid lg:grid-cols-2 min-h-[80vh]">
+      <div class="relative overflow-hidden fade-up">
+        <img
+          src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=80"
+          alt="Warm minimalist interior with tactile plaster walls and natural light"
+          class="w-full h-full min-h-[50vh] lg:min-h-full object-cover"
+        />
+      </div>
+      <div class="flex items-center px-8 md:px-16 lg:px-20 xl:px-28 py-20 md:py-24 lg:py-0 bg-travertine/20 fade-up">
+        <div class="max-w-lg">
+          <p class="text-xs tracking-[0.35em] uppercase text-charcoal/60 mb-8">Materiality</p>
+          <h2 class="font-serif text-4xl md:text-5xl font-light leading-tight mb-10 md:mb-14">
+            The language<br />of touch
+          </h2>
+          <div class="space-y-8 text-sm md:text-base leading-loose text-charcoal/85 font-light">
+            <p>
+              <span class="font-serif text-lg text-terracotta">Walnut</span> — deep, resonant, alive with movement. Our walnut is air-dried for two years before it enters our Los Angeles workshop. The result is a wood that breathes, that responds to California humidity and light with a slow, dignified patina.
+            </p>
+            <p>
+              <span class="font-serif text-lg text-terracotta">Clay</span> — earth made vessel. We work with Los Angeles ceramicists who fire at low temperatures, preserving the raw, matte surface of unglazed stoneware. Each piece carries the imprint of the maker's hands — thumb marks, subtle asymmetries, the evidence of craft.
+            </p>
+            <p>
+              <span class="font-serif text-lg text-terracotta">Micro-cement</span> — a seamless skin for walls and surfaces. Troweled by hand in thin, successive layers, it creates an uninterrupted field of warmth — mineral, matte, and endlessly tactile under the palm.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Material Detail Interlude -->
+  <section class="px-8 md:px-16 lg:px-24 py-32 md:py-44 lg:py-56">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-16 md:gap-12 lg:gap-20 fade-up">
+      <div>
+        <p class="font-serif text-2xl italic text-travertine mb-6">I</p>
+        <h3 class="font-serif text-xl md:text-2xl font-light mb-4">Surface</h3>
+        <p class="text-sm leading-loose text-charcoal/75 font-light">Every texture is chosen for how it feels at dusk — when the room grows quiet and your hand finds the arm of a chair, the rim of a bowl, the edge of a table.</p>
+      </div>
+      <div class="md:mt-16">
+        <p class="font-serif text-2xl italic text-travertine mb-6">II</p>
+        <h3 class="font-serif text-xl md:text-2xl font-light mb-4">Patina</h3>
+        <p class="text-sm leading-loose text-charcoal/75 font-light">We design for the fifth year, the tenth year, the generation after. Materials that improve with age are the only materials worth committing to.</p>
+      </div>
+      <div class="md:mt-32">
+        <p class="font-serif text-2xl italic text-travertine mb-6">III</p>
+        <h3 class="font-serif text-xl md:text-2xl font-light mb-4">Silence</h3>
+        <p class="text-sm leading-loose text-charcoal/75 font-light">The best objects do not announce themselves. They settle into a room like a breath held and released — present, grounded, utterly still.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dialogue Section -->
+  <section id="dialogue" class="px-8 md:px-16 lg:px-24 py-24 md:py-36 lg:py-48 bg-alabaster">
+    <div class="max-w-7xl mx-auto mb-20 md:mb-28 fade-up">
+      <p class="text-xs tracking-[0.35em] uppercase text-charcoal/60 mb-6">Dialogue</p>
+      <h2 class="font-serif text-4xl md:text-5xl lg:text-6xl font-light max-w-3xl">
+        In collaboration with<br /><span class="italic">independent makers</span>
+      </h2>
+      <p class="mt-8 md:mt-12 max-w-2xl text-base md:text-lg leading-loose text-charcoal/80 font-light">
+        Olivespire is not a factory. It is a constellation of relationships — with independent ceramicists, woodworkers, and makers across Los Angeles who share our reverence for material, form, and slow craft.
+      </p>
+    </div>
+
+    <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-12 md:gap-10 lg:gap-14">
+
+      <article class="fade-up">
+        <div class="overflow-hidden mb-8 md:mb-10">
+          <img
+            src="https://images.unsplash.com/photo-1612196808214-b8e1d6145a8c?auto=format&fit=crop&w=600&q=80"
+            alt="The Clay — authentic organic wabi-sabi ceramic pottery pieces"
+            class="w-full aspect-[4/5] object-cover"
+          />
+        </div>
+        <h3 class="font-serif text-2xl md:text-3xl font-light mb-5">The Clay</h3>
+        <p class="text-sm md:text-base leading-loose text-charcoal/80 font-light mb-6">
+          Our LA ceramic partners work in small batches, often no more than twelve pieces per firing. Clay is wedged by hand and shaped on slow wheels across studios in Echo Park and the Arts District. We accept the variations — the slight lean, the organic rim — as signatures of authenticity.
+        </p>
+        <p class="text-xs tracking-[0.2em] uppercase text-charcoal/50">Echo Park · Arts District</p>
+      </article>
+
+      <article class="md:mt-20 fade-up">
+        <div class="overflow-hidden mb-8 md:mb-10">
+          <img
+            src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=600&q=80"
+            alt="The Wood — meticulous close-up of natural premium wood grain and texture"
+            class="w-full aspect-[4/5] object-cover"
+          />
+        </div>
+        <h3 class="font-serif text-2xl md:text-3xl font-light mb-5">The Wood</h3>
+        <p class="text-sm md:text-base leading-loose text-charcoal/80 font-light mb-6">
+          Our LA woodworkers select each board individually, reading the grain like a map. Traditional joinery — no screws, no shortcuts — ensures that what we build will outlast us, from Highland Park workshops to sunlit studios in Venice.
+        </p>
+        <p class="text-xs tracking-[0.2em] uppercase text-charcoal/50">Highland Park · Venice</p>
+      </article>
+
+      <article class="md:mt-10 fade-up">
+        <div class="overflow-hidden mb-8 md:mb-10">
+          <img
+            src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=600&q=80"
+            alt="The Atelier — sunlit architectural interior design studio in Los Angeles"
+            class="w-full aspect-[4/5] object-cover"
+          />
+        </div>
+        <h3 class="font-serif text-2xl md:text-3xl font-light mb-5">The Atelier</h3>
+        <p class="text-sm md:text-base leading-loose text-charcoal/80 font-light mb-6">
+          The atelier is where design becomes object — a sunlit archive space in Downtown LA. Natural light, unhurried mornings, the sound of tools on stone and wood. We visit each maker's studio before any collaboration begins — because how something is made is as important as how it looks.
+        </p>
+        <p class="text-xs tracking-[0.2em] uppercase text-charcoal/50">Downtown LA · Boyle Heights</p>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- Closing Editorial -->
+  <section class="px-8 md:px-16 lg:px-24 py-32 md:py-48 lg:py-64">
+    <div class="max-w-5xl mx-auto text-center fade-up">
+      <p class="text-xs tracking-[0.35em] uppercase text-charcoal/60 mb-10">An Invitation</p>
+      <h2 class="font-serif text-3xl md:text-5xl lg:text-6xl font-light leading-tight mb-12 md:mb-16">
+        Come dwell<br />with us
+      </h2>
+      <p class="text-base md:text-lg leading-loose text-charcoal/80 font-light max-w-2xl mx-auto mb-16">
+        Olivespire is available by appointment from our Los Angeles atelier. Private viewings welcome — unhurried conversations about light, material, and the rooms you wish to inhabit across the city we call home.
+      </p>
+      <a href="mailto:olivespiretrading@outlook.com" class="inline-block text-xs tracking-[0.35em] uppercase text-terracotta hover:text-charcoal transition-colors duration-500">
+        Request a Viewing
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-warm-charcoal text-alabaster/90 px-8 md:px-16 lg:px-24 py-20 md:py-28 lg:py-36">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid md:grid-cols-12 gap-12 md:gap-8 mb-20 md:mb-28">
+        <div class="md:col-span-5">
+          <p class="font-serif text-2xl md:text-3xl tracking-widest uppercase mb-6">Olivespire</p>
+          <p class="text-sm leading-loose text-alabaster/60 font-light max-w-sm">
+            A Los Angeles atelier for premium designer furniture and objects. Crafted with intention, designed to endure — rooted in California light.
+          </p>
+        </div>
+        <div class="md:col-span-3 md:col-start-7">
+          <p class="text-[10px] tracking-[0.35em] uppercase text-alabaster/40 mb-6">Placements</p>
+          <ul class="space-y-3 text-sm font-light text-alabaster/70">
+            <li>Malibu</li>
+            <li>Silver Lake</li>
+            <li>Downtown LA</li>
+          </ul>
+        </div>
+        <div class="md:col-span-3">
+          <p class="text-[10px] tracking-[0.35em] uppercase text-alabaster/40 mb-6">Connect</p>
+          <ul class="space-y-3 text-sm font-light text-alabaster/70">
+            <li><a href="mailto:olivespiretrading@outlook.com" class="hover:text-alabaster transition-colors duration-500">olivespiretrading@outlook.com</a></li>
+            <li><a href="#" class="hover:text-alabaster transition-colors duration-500">Instagram</a></li>
+            <li><a href="#" class="hover:text-alabaster transition-colors duration-500">Journal</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="pt-12 md:pt-16 flex flex-col md:flex-row md:items-end md:justify-between gap-8">
+        <p class="font-serif text-5xl md:text-7xl lg:text-8xl font-light text-alabaster/15 leading-none tracking-tight select-none" aria-hidden="true">
+          Olivespire
+        </p>
+        <p class="text-[10px] tracking-[0.25em] uppercase text-alabaster/30 font-light">
+          &copy; 2026 Olivespire. All rights reserved.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) entry.target.classList.add('visible');
+        });
+      },
+      { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
+    );
+    document.querySelectorAll('.fade-up').forEach((el) => observer.observe(el));
+
+    const header = document.getElementById('site-header');
+    const hero = document.getElementById('hero');
+    const logoLink = document.getElementById('logo-link');
+    const navLinks = document.querySelectorAll('.nav-link');
+
+    function setHeaderLight() {
+      header.classList.remove('mix-blend-difference');
+      header.classList.add('bg-alabaster/90', 'backdrop-blur-sm');
+      logoLink.classList.remove('text-white');
+      logoLink.classList.add('text-terracotta');
+      navLinks.forEach((a) => {
+        a.classList.remove('text-white/90', 'hover:text-white');
+        a.classList.add('text-charcoal/80', 'hover:text-terracotta');
+      });
+    }
+
+    function setHeaderDark() {
+      header.classList.add('mix-blend-difference');
+      header.classList.remove('bg-alabaster/90', 'backdrop-blur-sm');
+      logoLink.classList.add('text-white');
+      logoLink.classList.remove('text-terracotta');
+      navLinks.forEach((a) => {
+        a.classList.add('text-white/90', 'hover:text-white');
+        a.classList.remove('text-charcoal/80', 'hover:text-terracotta');
+      });
+    }
+
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > hero.offsetHeight - 120) setHeaderLight();
+      else setHeaderDark();
+    });
+  </script>
+
+</body>
+</html>
